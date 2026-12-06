@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Juacoin - explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="mark">JUA</span>
+      <div>
+        <h1>Juacoin</h1>
+        <p id="chainName">explorador de la cadena</p>
+      </div>
+    </div>
+    <form id="nodeForm" class="node-picker">
+      <label>nodo</label>
+      <input id="nodeInput" value="http://localhost:8801" spellcheck="false" />
+      <button type="submit">conectar</button>
+      <span id="nodeState" class="dot"></span>
+    </form>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <form id="searchForm" class="search">
+    <input id="searchInput" placeholder="altura, hash de bloque, txid o direccion" spellcheck="false" />
+    <button type="submit">buscar</button>
+    <button type="button" id="clearBtn" hidden>volver</button>
+  </form>
+
+  <main>
+    <div id="detail" hidden></div>
+
+    <div id="home">
+      <div class="grid">
+        <div class="card">
+          <h2>ultimos bloques</h2>
+          <table id="blocksTable"><tbody></tbody></table>
+        </div>
+        <div class="card">
+          <h2>mempool <span id="mempoolCount" class="tag">0</span></h2>
+          <table id="mempoolTable"><tbody></tbody></table>
+          <p class="muted" id="mempoolEmpty">sin transacciones esperando</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    experimento local. las monedas no valen nada. <span id="peersLine"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

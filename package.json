@@ -1,0 +1,16 @@
+{
+  "name": "juacoin",
+  "version": "0.1.0",
+  "description": "Blockchain propia y descentralizada para experimentar: PoW, red P2P, wallets y explorer. Monedas sin valor real.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "node": "node src/node.js",
+    "wallet": "node src/wallet.js",
+    "devnet": "node scripts/devnet.js",
+    "explorer": "node scripts/serve-explorer.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
